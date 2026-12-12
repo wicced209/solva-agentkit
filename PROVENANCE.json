@@ -1,0 +1,69 @@
+{
+  "name": "solva-agentkit",
+  "version": "0.1.0",
+  "description": "SOLVA action provider for Coinbase AgentKit (community contribution). Open-source client only; no core, ledger, keys, owner machinery, or corpus.",
+  "author": "Jesse Armando Martinez Junior",
+  "license": "Apache-2.0",
+  "prepared": "2026-12-11",
+  "published": false,
+  "origin": {
+    "adapted_from": "greenlight_work/outreach/agentkit/solva_action_provider/ (solva_action_provider.py, README.md; tests directory was empty, tests written fresh for this package)",
+    "proposal": "https://github.com/coinbase/agentkit/issues/1719",
+    "consult": "Jesse AI /command plain-paragraph consult, one category (AgentKit provider open source), banked raw at hyper_analysis/agentkit_provider_consult_2026-12-11.json; response not flagged, Jesse AI abstained (did not hold it in record), so no consult claim was used in this package"
+  },
+  "hash_algorithm": "SHA3-512",
+  "hash_scope": "Every file in this repository except PROVENANCE.json itself, which cannot contain its own hash.",
+  "verify": "Recompute hashlib.sha3_512(file_bytes).hexdigest() for each listed path and compare.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 72,
+      "sha3_512": "180e1ee28683519c4a0d572c911954a6eb2aea2e9f0cf29dc1b64882423f76e6cde5a7ced77ddcba157921e0c4212c98d334ddbf8bce03d54c192c2640b9ccfc"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha3_512": "cacdb3350627166f556d5b129a58c3a7da664152af3a79df54bfef0594cf1df55f97024c2aa444fc655bb66f4d0cf5623004b239555950b91db3cbc159c3985b"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 1546,
+      "sha3_512": "dcbc0afe9d7f97e19515e9ac5da1e965281c123629c0294de2af93bb82d72df8bd98b82d9085501cca50f60786e291483776c39f09f3b1629beaafec8c53298b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5225,
+      "sha3_512": "d5c9b1b8043d44a47c4f9dd97906eb204782c2914c528798bd29ce16902be1eef157296513f7f50ba71199be55c9e64f55c985e1d46150a8c2d8c4b4a5c63d5e"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 2259,
+      "sha3_512": "24cca0d0e8d401d1485f48f190eb0ccc9b4254ef42539a514a47a452feca5f41ec3044e2a5c6bb6fafcc2e03df9e75db604eb9b87166392a967b0f359418eb24"
+    },
+    {
+      "path": "examples/basic_usage.py",
+      "bytes": 638,
+      "sha3_512": "4891c9542e7870fc5204a178c732ac0ffbc4862d30ae9c9245fe7b4f7f52e865f970e7f1853b533d25dedd3397a8b45fcbed3a6139bdad1a7107bfc0749e4632"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 1041,
+      "sha3_512": "83e63f26f8574c9be68f798ed0c450c65c28b498b37c5e4ab2368fdd09aaefb0aa474dc4394a0d7517920312b352c1b61f56a1ea3c1e18ee04ece49b58795e46"
+    },
+    {
+      "path": "src/solva_agentkit/__init__.py",
+      "bytes": 549,
+      "sha3_512": "04f45086445480c58ab74f7c4b2d63f61645a16bf8acff8df3a283a39003a1f9fbb3ea354518d6a71044a7142beb09317d1dda8ec1839b0b760837d7a3fdf0e9"
+    },
+    {
+      "path": "src/solva_agentkit/provider.py",
+      "bytes": 9493,
+      "sha3_512": "87d6ea10395361c1faac8992cc0290598fb4c9b53d60bfc8c9f67ba6985fc71e8ec804c2615c1a9c7d37115652ed58b05e7152514c5cabcc6afe385249ee85d9"
+    },
+    {
+      "path": "tests/test_provider.py",
+      "bytes": 7365,
+      "sha3_512": "ecf75a3205dfb269d0f428382759d393ab261f94f6a61e36c6287e385161de0ea2d391abb1cc2156b6ad7fbda0967613709cbf14292d4efba53a984d970f36f4"
+    }
+  ]
+}

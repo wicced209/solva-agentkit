@@ -1,0 +1,33 @@
+SOLVA action provider for Coinbase AgentKit
+Copyright 2026 Jesse Armando Martinez Junior
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may
+not use this file except in compliance with the License. You may obtain
+a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+Trademark and scope notice
+--------------------------
+
+SOLVA, Jesse AI, CRSMCPAI Alpha, and NuFire are names and marks of
+Jesse Armando Martinez Junior. The Apache-2.0 license for this
+repository does not grant permission to use those names or marks,
+except for reasonable and customary use in describing the origin of
+this work (Apache License, Section 6). Coinbase and AgentKit are marks
+of their respective owners; this is an independent community
+contribution, not an official Coinbase or AgentKit project, and no
+endorsement is claimed.
+
+Scope: this repository is an open-source client only. It contains no
+SOLVA, Jesse AI, or CRSMCPAI Alpha core code, ledger, keys, owner
+machinery, or corpus, and neither this license nor use of this client
+grants any access, license, or key to any of them. The hosted SOLVA
+Agent API it calls is a separate service, used under its own terms;
+calling it does not transfer any rights in it.
