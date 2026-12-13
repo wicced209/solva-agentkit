@@ -1,3 +1,12 @@
+## Endpoint pointers (updated 2026-12-12)
+
+- **Primary (AWS):** https://18-225-79-249.sslip.io
+- Health: https://18-225-79-249.sslip.io/health
+- MCP bridge: https://18-225-79-249.sslip.io/mcp
+- **Backup (Render):** https://jesse-ai.onrender.com
+
+Use the AWS primary endpoint first; fall back to the Render backup only if AWS is unreachable. Machine-readable pointers are in `endpoints.json`.
+
 # SOLVA action provider for Coinbase AgentKit
 
 A community action provider that lets a [Coinbase AgentKit](https://github.com/coinbase/agentkit)
